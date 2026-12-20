@@ -1,4 +1,4 @@
-const API_URL='https://script.google.com/macros/s/AKfycbzeGHvBH-JMBWhfatok7F1NHXmjbofjA-R2slDIc_8ASuOoBL-eeHmYbkNiQfI5LJKNOA/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbx-Mrhs0tYeiJJI71eALKM8a8MkQNu7XE4NJ6rV3Hn8BpFxGf6GOUn4mzNIIThPP_rF6g/exec';
 const KELAS=['Pegon Bacaan','Lambatan','Cepatan','Pra-Saringan','Saringan'];
 let S=null;try{S=JSON.parse(sessionStorage.getItem('pbm')||'null');}catch(e){}
 let charts=[],tt;const $=s=>document.querySelector(s);
